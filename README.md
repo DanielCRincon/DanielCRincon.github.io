@@ -1,46 +1,31 @@
-# Daniel Cabrera Rincon - Portfolio CV
+# CV de Daniel Cabrera Rincón
 
-Personal portfolio website showcasing my professional experience as a SAP ABAP Consultant and Full Stack Developer.
+Página publicada con GitHub Pages: https://danielcrincon.github.io
 
-## Features
+Español e inglés. La experiencia se muestra como una línea de tiempo donde se ven los trabajos simultáneos; al tocar cada uno se abre su detalle.
 
-- Interactive timeline with professional experience
-- Bilingual support (Spanish/English) with language toggle
-- PDF CV download functionality
-- Responsive design for all devices
-- Modern dark theme with smooth animations
+## Estructura
 
-## Tech Stack
+| Ruta | Contenido |
+|---|---|
+| `data/content.json` | Todo el texto, en los dos idiomas. Es lo único que se edita para cambiar el contenido |
+| `index.html`, `css/styles.css`, `js/app.js` | Página, sin dependencias externas |
+| `cv/` | CV en PDF, uno por idioma, con texto seleccionable |
+| `scripts/generar_pdf.py` | Genera los PDF y `og-image.png` desde `data/content.json` |
+| `fonts/` | Tipografía Archivo (licencia OFL) |
 
-- HTML5, CSS3, JavaScript (Vanilla)
-- html2pdf.js for PDF generation
-- Google Fonts (Inter, Fira Code)
-- Font Awesome icons
+Después de cambiar `data/content.json`, ejecutar `python scripts/generar_pdf.py` para que los PDF coincidan con la página.
 
-## Local Development
-
-Simply open `index.html` in your browser, or use a local server:
+## Ver en local
 
 ```bash
-# Using Python
 python -m http.server 8000
-
-# Using Node.js (npx)
-npx serve
 ```
 
-Then visit `http://localhost:8000`
+## Publicación
 
-## Deployment
+Cada push a `main` actualiza el sitio.
 
-This site is designed for GitHub Pages. Push to `main` branch and it will automatically deploy.
+## Contacto
 
-## Contact
-
-- Email: danielcabrerarincon@gmail.com
-- LinkedIn: [linkedin.com/in/daniel-cabrera-ia](https://linkedin.com/in/daniel-cabrera-ia)
-- GitHub: [github.com/DanielCRincon](https://github.com/DanielCRincon)
-
-## License
-
-MIT License - Feel free to use as inspiration for your own portfolio!
+danielcabrerarincon@gmail.com | [LinkedIn](https://linkedin.com/in/daniel-cabrera-ia) | [Edge Labs Dev](https://edgelabsdev.com)
