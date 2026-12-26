@@ -48,17 +48,17 @@ function buildCV(es) {
     var translations = window.i18n?.getCurrentTranslations();
     var jobs = translations?.experience?.jobs || [];
 
-    // Limitar a los primeros 6 trabajos más relevantes para el PDF
-    var topJobs = jobs.slice(0, 6);
+    // Incluir hasta el primer trabajo ABAP (2021) en el PDF
+    var topJobs = jobs.slice(0, 9);
 
     var profile = es
-        ? "Ingeniero de Software e Industrial con mas de 13 anos de experiencia en SAP ABAP. Especializado en modulos FI, SD, MM y HR. Actualmente expandiendo perfil como Desarrollador Full Stack con Go, PostgreSQL y Docker. Fundador de Colombia-IA, iniciativa open-source para democratizar la inteligencia artificial."
-        : "Software and Industrial Engineer with 13+ years of SAP ABAP experience. Specialized in FI, SD, MM, and HR modules. Currently expanding profile as Full Stack Developer with Go, PostgreSQL, and Docker. Founder of Colombia-IA, an open-source initiative to democratize AI.";
+        ? "Ingeniero de Software e Industrial, desarrollador SAP ABAP desde 2021 en los módulos FI, SD, MM y HR. Antes, 8 años del lado del negocio coordinando procesos y requerimientos SAP. También desarrollo soluciones Full Stack con Go, PostgreSQL y Docker. Fundador de Colombia-IA, iniciativa open-source para democratizar la inteligencia artificial."
+        : "Software and Industrial Engineer, SAP ABAP developer since 2021 in the FI, SD, MM, and HR modules. Before that, 8 years on the business side coordinating SAP processes and requirements. I also build Full Stack solutions with Go, PostgreSQL, and Docker. Founder of Colombia-IA, an open-source initiative to democratize AI.";
 
     var html = "";
     html += "<div style='font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #333; line-height: 1.4; padding: 15px; background: white; width: 100%; max-width: 800px; margin: 0; word-wrap: break-word; overflow-wrap: break-word; position: relative;'>";
     
-    html += "<h1 style='font-size: 24px; color: #0A192F; text-align: center; margin-bottom: 5px;'>DANIEL CABRERA RINCON</h1>";
+    html += "<h1 style='font-size: 24px; color: #0A192F; text-align: center; margin-bottom: 5px;'>DANIEL CABRERA RINCÓN</h1>";
     html += "<p style='text-align: center; color: #555; margin-bottom: 5px; font-size: 14px;'>SAP ABAP Consultant | Full Stack Developer</p>";
     html += "<p style='text-align: center; font-size: 11px; color: #666; margin-bottom: 15px;'>danielcabrerarincon@gmail.com | +57 322 253 9049<br>linkedin.com/in/daniel-cabrera-ia | github.com/DanielCRincon</p>";
 
@@ -90,17 +90,17 @@ function buildCV(es) {
         html += "</div>";
     }
 
-    html += "<h2 style='font-size: 16px; color: #0A192F; border-bottom: 2px solid #0A192F; padding-bottom: 3px; margin: 15px 0 10px 0;'>" + (es ? "HABILIDADES TECNICAS" : "TECHNICAL SKILLS") + "</h2>";
+    html += "<h2 style='font-size: 16px; color: #0A192F; border-bottom: 2px solid #0A192F; padding-bottom: 3px; margin: 15px 0 10px 0;'>" + (es ? "HABILIDADES TÉCNICAS" : "TECHNICAL SKILLS") + "</h2>";
     html += "<div style='margin-bottom: 12px; font-size: 12px;'>";
     html += "<div style='margin-bottom: 5px;'><span style='font-weight: bold;'>SAP:</span> FI, SD, MM, HR, PM, BAPIs, User Exits, Enhancements, SmartForms, ALV, RFC, OData, SAP Gateway</div>";
     html += "<div style='margin-bottom: 5px;'><span style='font-weight: bold;'>Development:</span> Go, JavaScript, Python, C#, HTML5, CSS3, REST APIs, Docker, Git</div>";
     html += "<div style='margin-bottom: 5px;'><span style='font-weight: bold;'>Databases:</span> PostgreSQL, SAP HANA, SQLite, SQL</div>";
-    html += "<div style='margin-bottom: 5px;'><span style='font-weight: bold;'>" + (es ? "Metodologias" : "Methodologies") + ":</span> Scrum, Agile, PMI</div>";
+    html += "<div style='margin-bottom: 5px;'><span style='font-weight: bold;'>" + (es ? "Metodologías" : "Methodologies") + ":</span> Scrum, Agile, PMI</div>";
     html += "</div>";
 
-    html += "<h2 style='font-size: 16px; color: #0A192F; border-bottom: 2px solid #0A192F; padding-bottom: 3px; margin: 15px 0 10px 0;'>" + (es ? "EDUCACION" : "EDUCATION") + "</h2>";
-    html += "<div style='margin-bottom: 8px; font-size: 12px;'><span style='font-weight: bold; color: #0A192F;'>2022</span> - " + (es ? "Ingeniero de Software" : "Software Engineer") + " - Politecnico GranColombiano</div>";
-    html += "<div style='margin-bottom: 8px; font-size: 12px;'><span style='font-weight: bold; color: #0A192F;'>2006</span> - " + (es ? "Ingeniero Industrial" : "Industrial Engineer") + " - Escuela Colombiana de Ingenieria</div>";
+    html += "<h2 style='font-size: 16px; color: #0A192F; border-bottom: 2px solid #0A192F; padding-bottom: 3px; margin: 15px 0 10px 0;'>" + (es ? "EDUCACIÓN" : "EDUCATION") + "</h2>";
+    html += "<div style='margin-bottom: 8px; font-size: 12px;'><span style='font-weight: bold; color: #0A192F;'>2022</span> - " + (es ? "Ingeniero de Software" : "Software Engineer") + " - Politécnico GranColombiano</div>";
+    html += "<div style='margin-bottom: 8px; font-size: 12px;'><span style='font-weight: bold; color: #0A192F;'>2006</span> - " + (es ? "Ingeniero Industrial" : "Industrial Engineer") + " - Escuela Colombiana de Ingeniería</div>";
 
     html += "<h2 style='font-size: 16px; color: #0A192F; border-bottom: 2px solid #0A192F; padding-bottom: 3px; margin: 15px 0 10px 0;'>" + (es ? "CERTIFICACIONES" : "CERTIFICATIONS") + "</h2>";
     html += "<ul style='margin-left: 20px; margin-top: 5px; font-size: 12px;'>";
