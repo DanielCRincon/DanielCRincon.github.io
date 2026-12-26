@@ -52,8 +52,8 @@ function buildCV(es) {
     var topJobs = jobs.slice(0, 9);
 
     var profile = es
-        ? "Ingeniero de Software e Industrial, desarrollador SAP ABAP desde 2021 en los módulos FI, SD, MM y HR. Antes, 8 años del lado del negocio coordinando procesos y requerimientos SAP. También desarrollo soluciones Full Stack con Go, PostgreSQL y Docker. Fundador de Colombia-IA, iniciativa open-source para democratizar la inteligencia artificial."
-        : "Software and Industrial Engineer, SAP ABAP developer since 2021 in the FI, SD, MM, and HR modules. Before that, 8 years on the business side coordinating SAP processes and requirements. I also build Full Stack solutions with Go, PostgreSQL, and Docker. Founder of Colombia-IA, an open-source initiative to democratize AI.";
+        ? "Ingeniero de Software e Industrial, desarrollador SAP ABAP desde 2021 en los módulos FI, SD, MM y HR. 13 años en Colgas (2010-2023), donde coordiné procesos y requerimientos SAP del lado del negocio y empecé en ABAP. También desarrollo soluciones Full Stack con Go, PostgreSQL y Docker. Fundador de Colombia-IA, iniciativa open-source para democratizar la inteligencia artificial."
+        : "Software and Industrial Engineer, SAP ABAP developer since 2021 in the FI, SD, MM, and HR modules. 13 years at Colgas (2010-2023), where I coordinated SAP processes and requirements on the business side and started in ABAP. I also build Full Stack solutions with Go, PostgreSQL, and Docker. Founder of Colombia-IA, an open-source initiative to democratize AI.";
 
     var html = "";
     html += "<div style='font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #333; line-height: 1.4; padding: 15px; background: white; width: 100%; max-width: 800px; margin: 0; word-wrap: break-word; overflow-wrap: break-word; position: relative;'>";

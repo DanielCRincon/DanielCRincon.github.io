@@ -24,11 +24,12 @@
     "about": {
       "title": "Sobre mí",
       "p1": "Soy un profesional con formación dual como <span class=\"highlight\">Ingeniero de Software</span> e <span class=\"highlight\">Ingeniero Industrial</span>, lo que me brinda una perspectiva única para abordar problemas técnicos y de negocio.",
-      "p2": "Desarrollo en SAP ABAP desde <span class=\"highlight\">2021</span>, para los módulos FI, SD, MM y HR. Antes trabajé <span class=\"highlight\">8 años</span> del lado del negocio, coordinando procesos y requerimientos SAP. También construyo soluciones como <span class=\"highlight\">Desarrollador Full Stack</span> con Go, PostgreSQL y Docker.",
+      "p2": "Trabajé <span class=\"highlight\">13 años en Colgas</span> (2010-2023), donde coordiné procesos y requerimientos SAP del lado del negocio y empecé a desarrollar en ABAP. Desarrollo en SAP ABAP desde <span class=\"highlight\">2021</span>, para los módulos FI, SD, MM y HR. También construyo soluciones como <span class=\"highlight\">Desarrollador Full Stack</span> con Go, PostgreSQL y Docker.",
       "p3": "Mi enfoque une la robustez del mundo Enterprise con la agilidad de las nuevas tecnologías. Soy fundador de <span class=\"highlight\">Colombia-IA</span>, iniciativa open-source para democratizar la inteligencia artificial.",
       "years": "Desarrollador ABAP desde",
-      "projects": "Años en procesos SAP, del lado del negocio",
-      "certifications": "Certificaciones"
+      "projects": "Proyectos completados",
+      "certifications": "Certificaciones",
+      "tenure": "Años en Colgas (2010-2023)"
     },
     "experience": {
       "title": "Experiencia Profesional",
@@ -195,7 +196,7 @@
         },
         {
           "title": "Desarrollador ABAP Junior",
-          "company": "Nortesantandereana de Gas S.A. E.S.P.",
+          "company": "Colgas - Nortesantandereana de Gas S.A. E.S.P.",
           "date": "Junio 2021 - Junio 2023",
           "location": "Bogotá, Colombia",
           "description": [
@@ -244,7 +245,7 @@
         },
         {
           "title": "Jefe de Procesos",
-          "company": "Nortesantandereana de Gas S.A. E.S.P.",
+          "company": "Colgas - Nortesantandereana de Gas S.A. E.S.P.",
           "date": "Enero 2012 - Junio 2020",
           "location": "Bogotá, Colombia",
           "description": [
@@ -387,11 +388,12 @@
     "about": {
       "title": "About Me",
       "p1": "I'm a professional with dual education as a <span class=\"highlight\">Software Engineer</span> and <span class=\"highlight\">Industrial Engineer</span>, which gives me a unique perspective for addressing technical and business challenges.",
-      "p2": "I have been developing in SAP ABAP since <span class=\"highlight\">2021</span>, for the FI, SD, MM, and HR modules. Before that, I spent <span class=\"highlight\">8 years</span> on the business side, coordinating SAP processes and requirements. I also build solutions as a <span class=\"highlight\">Full Stack Developer</span> with Go, PostgreSQL, and Docker.",
+      "p2": "I worked at <span class=\"highlight\">Colgas for 13 years</span> (2010-2023), where I coordinated SAP processes and requirements on the business side and started developing in ABAP. I have been developing in SAP ABAP since <span class=\"highlight\">2021</span>, for the FI, SD, MM, and HR modules. I also build solutions as a <span class=\"highlight\">Full Stack Developer</span> with Go, PostgreSQL, and Docker.",
       "p3": "My approach combines the robustness of the Enterprise world with the agility of new technologies. I'm the founder of <span class=\"highlight\">Colombia-IA</span>, an open-source initiative to democratize artificial intelligence.",
       "years": "ABAP developer since",
-      "projects": "Years in SAP processes, on the business side",
-      "certifications": "Certifications"
+      "projects": "Projects completed",
+      "certifications": "Certifications",
+      "tenure": "Years at Colgas (2010-2023)"
     },
     "experience": {
       "title": "Professional Experience",
@@ -558,7 +560,7 @@
         },
         {
           "title": "Junior ABAP Developer",
-          "company": "Nortesantandereana de Gas S.A. E.S.P.",
+          "company": "Colgas - Nortesantandereana de Gas S.A. E.S.P.",
           "date": "June 2021 - June 2023",
           "location": "Bogota, Colombia",
           "description": [
@@ -607,7 +609,7 @@
         },
         {
           "title": "Process Manager",
-          "company": "Nortesantandereana de Gas S.A. E.S.P.",
+          "company": "Colgas - Nortesantandereana de Gas S.A. E.S.P.",
           "date": "January 2012 - June 2020",
           "location": "Bogota, Colombia",
           "description": [
